@@ -1,7 +1,7 @@
 // ============================================================
 // data.js — All scholarship, loan, subsidy & helpline data
 // Source: Student Scholarship & Education Loan Directory India
-// Data snapshot: 06 November 2026
+// Data snapshot: 25 November 2026
 // ============================================================
 
 const SCHOLARSHIPS = [
@@ -27,7 +27,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Student must be above 80th percentile in board. Cannot receive another scholarship simultaneously. Apply via NSP OTR.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["ug", "pg", "merit", "income-based"]
   },
   {
@@ -51,7 +51,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Max 2 girl children per family. For first-year (4 yr support) or lateral entry (3 yr support). Course & institute must meet AICTE rules.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["girl", "engineering", "diploma", "income-based"]
   },
   {
@@ -75,7 +75,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "⚠️ Must give UDID data-sharing consent on UDID portal BEFORE applying on NSP.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["pwd", "engineering", "diploma"]
   },
   {
@@ -99,7 +99,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "For vulnerable groups: orphans, COVID-19 orphans, CAPF/Armed Forces martyrs' wards. Check exact group definitions in current guideline.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["orphan", "capf", "engineering", "diploma"]
   },
   {
@@ -123,7 +123,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.ugc.gov.in/Scholarships/stu_Scholarship5",
     portal: "NSP – scholarships.gov.in",
     notes: "10,000 slots annually. Must have passed Class 12 from NE school. Regular UG only.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["northeast", "ug", "income-based"]
   },
   {
@@ -147,7 +147,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
     portal: "NSP – scholarships.gov.in",
     notes: "10,000 slots/year. Age limit 30 years. Integrated programme students: PG component only.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["pg", "merit", "ugc"]
   },
   {
@@ -156,7 +156,7 @@ const SCHOLARSHIPS = [
     provider: "Dept. of Social Justice & Empowerment",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026 (Top Class College); 15-Nov-2026 (Top Class School)",
+    deadline: "30-Nov-2026 (Top Class College); Top Class School CLOSED (15-Nov-2026)",
     amount: "Varies by component (Post-Matric, Top Class School/College)",
     amountShort: "Varies by component",
     income: "As per scheme (varies by sub-scheme)",
@@ -170,8 +170,8 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://socialjustice.gov.in/index.php/schemes/101",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ Rajasthan, Kerala & Karnataka students for Top Class School: wait for state-specific enablement. Check NSP live announcement.",
-    lastVerified: "06-Nov-2026",
+    notes: "⚠️ Top Class School window (15-Nov-2026) has passed. Rajasthan, Kerala & Karnataka students: check NSP live announcement for any state-specific enablement. Top Class College & Post-Matric still open till 30-Nov-2026.",
+    lastVerified: "25-Nov-2026",
     tags: ["obc", "ebc", "dnt", "post-matric"]
   },
   {
@@ -195,7 +195,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Institution must be in empanelled list. Use 2026-27 scheme guideline for exact income cap and institute list.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["sc", "higher-education", "top-class"]
   },
   {
@@ -219,7 +219,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Separate scholarship and fellowship components. Check which component you need and eligible institution.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["st", "higher-education"]
   },
   {
@@ -228,7 +228,7 @@ const SCHOLARSHIPS = [
     provider: "Dept. of Empowerment of Persons with Disabilities",
     type: ["central", "pwd"],
     status: "open",
-    deadline: "30-Nov-2026 (Post-Matric & Top Class); 31-Oct-2026 (Pre-Matric — LIKELY CLOSED)",
+    deadline: "30-Nov-2026 (Post-Matric & Top Class); Pre-Matric CLOSED (31-Oct-2026)",
     amount: "As per disability/scheme guideline",
     amountShort: "As per scheme",
     income: "As per annual guideline",
@@ -242,8 +242,8 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ UDID data-sharing consent on UDID portal required BEFORE applying. Pre-Matric window likely closed (31-Oct-2026).",
-    lastVerified: "06-Nov-2026",
+    notes: "⚠️ UDID data-sharing consent on UDID portal required BEFORE applying. Pre-Matric window is CLOSED (31-Oct-2026); only Post-Matric & Top Class remain open till 30-Nov-2026.",
+    lastVerified: "25-Nov-2026",
     tags: ["pwd", "pre-matric", "post-matric"]
   },
   {
@@ -267,7 +267,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://nosmsje.gov.in/",
     portal: "nosmsje.gov.in",
     notes: "125 total slots; 30% for women. Payments via Indian Missions, not direct to student. Check current cycle opening.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["sc", "overseas", "masters", "phd"]
   },
   {
@@ -291,7 +291,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Very specific: defined martyr/disabled/retired categories. Not for all CAPF wards. Read current FAQ.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["capf", "defence", "professional"]
   },
   {
@@ -315,7 +315,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Police martyr must have died in a notified terror or Naxal attack. Check eligibility with state police authority.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["police", "martyr"]
   },
   {
@@ -339,7 +339,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Service-related categories of railway employees apply. Check current NSP scheme specification.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["railway", "ward"]
   },
   {
@@ -347,8 +347,8 @@ const SCHOLARSHIPS = [
     name: "Financial Assistance for Wards of Beedi/Cine/IOMC/LSDM Workers",
     provider: "Ministry of Labour & Employment",
     type: ["central"],
-    status: "verify",
-    deadline: "31-Oct-2026 (LIKELY CLOSED for fresh students)",
+    status: "closed",
+    deadline: "CLOSED (31-Oct-2026)",
     amount: "Class-wise benefits as per scheme",
     amountShort: "Class-wise",
     income: "Worker family",
@@ -362,17 +362,17 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ NSP showed student application closed 31-Oct-2026. Verify before showing as open.",
-    lastVerified: "06-Nov-2026",
-    tags: ["labour", "pre-matric", "post-matric"]
+    notes: "⚠️ NSP student application closed 31-Oct-2026. Watch NSP for the next cycle or any reopening notice.",
+    lastVerified: "25-Nov-2026",
+    tags: ["labour", "pre-matric", "post-matric", "closed"]
   },
   {
     id: 16,
     name: "National Means-cum-Merit Scholarship (NMMS)",
     provider: "Dept. of School Education & Literacy",
     type: ["central", "merit"],
-    status: "open",
-    deadline: "15-Nov-2026",
+    status: "closed",
+    deadline: "CLOSED for students (15-Nov-2026). Institute (L1) verification till 30-Nov-2026; District (L2) verification till 15-Dec-2026",
     amount: "As per scheme (school continuation support)",
     amountShort: "School-level support",
     income: "Economically Weaker Sections",
@@ -386,9 +386,9 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "For Class 8 students in government/local body/aided schools. NOT a college-level scholarship. State-level test required.",
-    lastVerified: "06-Nov-2026",
-    tags: ["school", "class8", "ews", "merit"]
+    notes: "⚠️ Student application window closed 15-Nov-2026. Already-applied students: ensure school (L1, by 30-Nov-2026) and district (L2, by 15-Dec-2026) verification is completed. NOT a college-level scholarship. State-level test required.",
+    lastVerified: "25-Nov-2026",
+    tags: ["school", "class8", "ews", "merit", "closed"]
   },
   {
     id: 17,
@@ -411,7 +411,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "For students domiciled in J&K or Ladakh. Seats and fee/maintenance amounts vary. Check if fresh or renewal for your year.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["jk", "ladakh", "professional"]
   },
 
@@ -437,7 +437,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarship.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "Rajasthan domicile required. RBSE board only. Top 1,00,000 in merit. Max 5 years support.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "ug", "merit", "income-based"]
   },
   {
@@ -461,7 +461,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://sje.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "For SBC/MBC category girls in Rajasthan only. Minimum marks and attendance apply every year.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "girl", "sbc", "mbc"]
   },
   {
@@ -485,7 +485,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://sje.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "Selection by merit list. Limited scooty allocation. Check current year's district notice.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "girl", "sbc", "scooty"]
   },
   {
@@ -509,7 +509,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarship.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "Merit-based allocation. Check exact board percentage threshold and category from current notification.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "girl", "merit", "scooty"]
   },
   {
@@ -533,7 +533,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://sje.rajasthan.gov.in/",
     portal: "sjms.rajasthan.gov.in / SSO",
     notes: "Different components for different exam achievements. Check approved college/exam list. Category, income and marks all matter.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "competitive", "iit", "nit", "upsc"]
   },
   {
@@ -557,7 +557,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarship.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "NEVER apply a single amount for all categories. Amount depends on category, course group, hosteller/day scholar status. Renewal needs attendance.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "sc", "st", "obc", "sbc", "ebc", "dnt", "post-matric"]
   },
   {
@@ -581,7 +581,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarship.rajasthan.gov.in/",
     portal: "Rajasthan SSO – sso.rajasthan.gov.in",
     notes: "Check current notification for exact eligibility. Not all private institutions may be covered.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["rajasthan", "fee-assistance"]
   },
 
@@ -607,7 +607,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.parivartanecss.com/",
     portal: "parivartanecss.com (redirects to Buddy4Study form)",
     notes: "Crisis preference: personal/family crisis in past 3 years threatening study. Apply via official Parivartan ECSS site.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "hdfc", "income-based", "all-levels"]
   },
   {
@@ -615,8 +615,8 @@ const SCHOLARSHIPS = [
     name: "Kotak Kanya Scholarship 2026-27",
     provider: "Kotak Education Foundation",
     type: ["private", "girl", "merit"],
-    status: "open",
-    deadline: "15-Nov-2026",
+    status: "closed",
+    deadline: "CLOSED (15-Nov-2026 deadline passed)",
     amount: "₹1,50,000/yr until completion of eligible professional graduation",
     amountShort: "₹1,50,000/yr",
     income: "Up to ₹6 Lakh / year",
@@ -630,17 +630,17 @@ const SCHOLARSHIPS = [
     helpEmail: "kotakscholarship@buddy4study.com",
     officialURL: "https://www.buddy4study.com/page/kotak-kanya-scholarship",
     portal: "buddy4study.com",
-    notes: "Must be in first year of professional graduation in 2026-27. NIRF/NAAC institution required. Employee-family exclusions.",
-    lastVerified: "06-Nov-2026",
-    tags: ["private", "kotak", "girl", "merit", "professional", "ug"]
+    notes: "⚠️ Applications CLOSED for 2026-27 cycle. Watch for 2027-28 opening. Must be in first year of professional graduation. NIRF/NAAC institution required. Employee-family exclusions.",
+    lastVerified: "25-Nov-2026",
+    tags: ["private", "kotak", "girl", "merit", "professional", "ug", "closed"]
   },
   {
     id: 27,
     name: "Tata Capital Pankh Scholarship Programme 2026-27",
     provider: "Tata Capital Limited",
     type: ["private", "merit"],
-    status: "open",
-    deadline: "15-Nov-2026",
+    status: "closed",
+    deadline: "CLOSED (15-Nov-2026 deadline passed)",
     amount: "₹10,000–₹18,000 (Class 11-12/Diploma/ITI) based on marks · ₹12,000–₹18,000 (General UG/Diploma/ITI)",
     amountShort: "₹10,000–₹18,000 (marks-linked)",
     income: "Up to ₹4 Lakh / year",
@@ -654,9 +654,9 @@ const SCHOLARSHIPS = [
     helpEmail: "pankh@buddy4study.com",
     officialURL: "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme-for-professional-undergraduate-courses",
     portal: "buddy4study.com",
-    notes: "Award amount scales with marks: 60-80% → lower tier; 80-90% → mid; 90%+ → maximum. Display live deadline from application track.",
-    lastVerified: "06-Nov-2026",
-    tags: ["private", "tata", "merit", "income-based", "class11-12", "ug"]
+    notes: "⚠️ Applications CLOSED for 2026-27 (15-Nov-2026 passed). Watch for next cycle. Award amount scales with marks: 60-80% → lower tier; 80-90% → mid; 90%+ → maximum.",
+    lastVerified: "25-Nov-2026",
+    tags: ["private", "tata", "merit", "income-based", "class11-12", "ug", "closed"]
   },
   {
     id: 28,
@@ -679,7 +679,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.buddy4study.com/page/sdef-india-scholarship-program-2026-27",
     portal: "buddy4study.com",
     notes: "Gap year after Class 12 may disqualify. First-year students only. No management quota.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "sdef", "merit", "engineering", "medical", "ug"]
   },
   {
@@ -703,7 +703,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.reliancefoundation.org/UG_Scholarship.aspx",
     portal: "scholarships.reliancefoundation.org",
     notes: "⚠️ Applications CLOSED for 2026-27 cycle. Watch for 2027-28 opening. Merit-cum-means + mandatory aptitude test.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "reliance", "merit", "ug", "closed"]
   },
   {
@@ -727,7 +727,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.sbiashascholarship.co.in/",
     portal: "sbiashascholarship.co.in",
     notes: "⚠️ CLOSED for 2026-27 (19-Sep-2026 deadline passed). Watch for 2027-28. Tracks: School / NIRF UG / PG / MBBS / IIT / IIM / Overseas SC/ST.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "sbi", "merit", "closed", "all-levels"]
   },
   {
@@ -751,7 +751,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://app.sitaramjindalfoundation.org/Student/FAQ",
     portal: "app.sitaramjindalfoundation.org",
     notes: "No fixed deadline — rolling applications. Final-year students NOT eligible. Income certificate must not be older than 4 years. Half-yearly disbursement.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "income-based", "all-levels", "rolling"]
   },
 
@@ -777,7 +777,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Apply via NSP OTR. Max 2 children per family across Ministry of Minority Affairs scholarships. Verify exact deadline on NSP – conflicting dates reported.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["minority", "post-matric", "income-based"]
   },
   {
@@ -801,7 +801,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Minimum 50% marks mandatory. For professional/technical courses at notified institutions only. Apply via NSP.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["minority", "merit", "engineering", "medical", "professional"]
   },
   {
@@ -825,7 +825,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://maef.nic.in/",
     portal: "maef.nic.in",
     notes: "Applied separately at maef.nic.in (not on NSP). Operated by Maulana Azad Education Foundation. Verify current cycle status.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["minority", "girl", "class9-12", "income-based"]
   },
   {
@@ -849,7 +849,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.reliancefoundation.org/",
     portal: "scholarships.reliancefoundation.org",
     notes: "PG scholarship (separate from UG scheme). Published around Aug-2026. Verify current cycle status and eligibility on official portal.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "reliance", "pg", "merit"]
   },
   {
@@ -873,7 +873,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.narotamsekhsaria.org/",
     portal: "webportalapp.com/sp/narotam_application_portal",
     notes: "Financial assistance is interest-free but REPAYABLE (loan-scholarship). Age limit below 30. Must be from accredited Indian university. Check portal for current cycle.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "pg", "phd", "merit", "overseas"]
   },
   {
@@ -897,7 +897,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://jntataendowment.org/",
     portal: "jntataendowment.org",
     notes: "Loan scholarship — REPAYABLE. For study abroad. Apply window typically Jan–March. Verify 2026-27 cycle status. Next cycle expected early 2027.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "overseas", "pg", "merit"]
   },
   {
@@ -921,7 +921,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://inlaksfoundation.org/opportunities/",
     portal: "inlaksfoundation.org",
     notes: "Merit-based; some arts/music categories excluded. For study at selected top foreign universities. Verify eligibility and application window on official portal.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "overseas", "pg", "merit"]
   },
   {
@@ -945,7 +945,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.kcmet.org/",
     portal: "kcmet.org",
     notes: "Interest-free but REPAYABLE loan scholarship. Next window reported March 2027. Verify on official site.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "pg", "merit"]
   },
   {
@@ -969,7 +969,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.infosys.org/",
     portal: "infosys.org",
     notes: "Income limit ~₹8 Lakh and amount ~₹1,00,000 are reported figures — verify on official Infosys Foundation page.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "merit", "engineering", "stem"]
   },
   {
@@ -993,7 +993,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.buddy4study.com/",
     portal: "buddy4study.com",
     notes: "Income limit ~₹4 Lakh and amount ₹25,000–₹35,000 are reported; verify details. For girl students in STEM courses.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "girl", "merit", "stem", "engineering"]
   },
   {
@@ -1017,7 +1017,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://ongcscholar.org/",
     portal: "ongcscholar.org",
     notes: "ONGC Foundation CSR scholarship. Amount ~₹48,000/yr is reported; verify on official portal. Available for SC/ST/OBC/General-EWS categories.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "sc", "st", "obc", "higher-education"]
   },
   {
@@ -1041,7 +1041,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.buddy4study.com/",
     portal: "buddy4study.com",
     notes: "CSR scholarship for talented, deserving transgender students. Apply via Buddy4Study listing. Verify exact amount and eligibility criteria.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "other-gender", "income-based"]
   },
   {
@@ -1065,7 +1065,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.felixscholarship.org/",
     portal: "felixscholarship.org",
     notes: "For Indian students (often from disadvantaged backgrounds) for postgraduate study at Oxford or Reading. Verify current cycle eligibility and application window.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "overseas", "pg", "merit"]
   },
   {
@@ -1089,7 +1089,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.gatescambridge.org/",
     portal: "gatescambridge.org",
     notes: "Highly competitive, fully-funded scholarship for outstanding students at Cambridge. Must first be admitted to Cambridge. Not for UK citizens.",
-    lastVerified: "06-Nov-2026",
+    lastVerified: "25-Nov-2026",
     tags: ["private", "overseas", "pg", "phd", "merit"]
   }
 ];
@@ -1364,7 +1364,7 @@ const SUBSIDIES = [
     summary: "Unified portal for education loans at notified Quality Higher Educational Institutions (QHEIs). Collateral-free, guarantor-free loans for QHEI students. 3% interest subvention for income ≤₹8L on loans ≤₹10L during moratorium.",
     income: "≤₹8 Lakh/yr for 3% subvention · ≤₹4.5 Lakh/yr for CSIS (100% subvention)",
     loanCap: "Loan ≤₹10L for interest subvention · ₹7.5L for 75% credit guarantee",
-    important: "Only merit/open-competitive admission to listed QHEIs. Management quota excluded. FY 2025-26 claim window: 01-Sep-2026 to 31-Dec-2026. Student must opt for subvention on PM-Vidyalaxmi portal.",
+    important: "Only merit/open-competitive admission to listed QHEIs. Management quota excluded. FY 2025-26 claim window: 01-Sep-2026 to 31-Dec-2026 (open now – about 5 weeks left). Student must opt for subvention on PM-Vidyalaxmi portal.",
     portal: "https://pmvidyalaxmi.co.in/",
     phone: "1800 1031",
     email: "support@pmvidyalaxmi.co.in"
@@ -1376,7 +1376,7 @@ const SUBSIDIES = [
     summary: "100% interest subsidy during the moratorium (course + 1 year) for students from families with income ≤₹4.5 Lakh pursuing eligible technical/professional courses at approved Indian institutions, on loans ≤₹10 Lakh.",
     income: "≤₹4.5 Lakh / year",
     loanCap: "Education loan ≤₹10 Lakh",
-    important: "Subsidy ≠ principal waiver. After moratorium, full repayment applies. Ensure bank has tagged loan correctly and submitted claim. FY 2025-26 claim window: 01-Sep to 31-Dec-2026.",
+    important: "Subsidy ≠ principal waiver. After moratorium, full repayment applies. Ensure bank has tagged loan correctly and submitted claim. FY 2025-26 claim window: 01-Sep to 31-Dec-2026 (open now – about 5 weeks left).",
     portal: "https://pmvidyalaxmi.co.in/",
     phone: "1800 1031",
     email: "support@pmvidyalaxmi.co.in"
@@ -1529,7 +1529,7 @@ const HELPLINES = [
     hours: "Mon–Fri 10:00–18:00 IST",
     email: "kotakscholarship@buddy4study.com",
     website: "https://www.buddy4study.com/page/kotak-kanya-scholarship",
-    note: "Verify contact on current application page."
+    note: "⚠️ 2026-27 applications closed. Watch for next cycle. Verify contact on current application page."
   },
   {
     name: "Tata Capital Pankh Scholarship",
@@ -1537,7 +1537,7 @@ const HELPLINES = [
     hours: "Mon–Fri 10:00–18:00 IST",
     email: "pankh@buddy4study.com",
     website: "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme-for-professional-undergraduate-courses",
-    note: "Verify contact on current application page."
+    note: "⚠️ 2026-27 applications closed. Watch for next cycle. Verify contact on current application page."
   },
   {
     name: "Cybercrime Helpline (Fraud / Scam Report)",
