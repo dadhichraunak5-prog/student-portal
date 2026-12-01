@@ -921,8 +921,7 @@ function dismissIntro() {
 }
 
 // Prevent scroll during intro
-// Prevent scroll during intro
-document.body.style.overflow = 'hidden';
+
 
 // ══════════════════════════════════════════════
 // CONTACT & FEEDBACK (ScholarPathIndia@proton.me)
