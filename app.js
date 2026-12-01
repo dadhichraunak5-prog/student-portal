@@ -773,14 +773,24 @@ ${name.split(',')[0] || '[Your Name]'}
 Contact found on: ScholarPath India Portal | Official contact source: ${contact.name}`;
 
   draftEl.classList.remove('hidden');
-  draftEl.innerHTML = `
-    <div style="margin-bottom:10px;font-size:0.8rem;color:var(--warning)">⚠️ Review this draft carefully before sending. This is a template — fill in your specific details.</div>
-    <pre style="white-space:pre-wrap;font-family:monospace;font-size:0.82rem;line-height:1.7">${draft}</pre>
-    <button class="copy-btn" onclick="copyEmailDraft(this, \`${draft.replace(/`/g, '\\`')}\`)">📋 Copy to Clipboard</button>
-    <div style="margin-top:12px;font-size:0.8rem;color:var(--text3)">
-      📧 Send to: <strong>${contact.email}</strong>
-    </div>
-  `;
+  draftEl.innerHTML = '';
+  const note = document.createElement('div');
+  note.style.cssText = 'margin-bottom:10px;font-size:0.8rem;color:var(--warning)';
+  note.textContent = '⚠️ Review this draft carefully before sending. This is a template — fill in your specific details.';
+  const pre = document.createElement('pre');
+  pre.style.cssText = 'white-space:pre-wrap;font-family:monospace;font-size:0.82rem;line-height:1.7';
+  pre.textContent = draft;
+  const copyBtn = document.createElement('button');
+  copyBtn.className = 'copy-btn';
+  copyBtn.textContent = '📋 Copy to Clipboard';
+  copyBtn.addEventListener('click', () => copyEmailDraft(copyBtn, draft));
+  const sendTo = document.createElement('div');
+  sendTo.style.cssText = 'margin-top:12px;font-size:0.8rem;color:var(--text3)';
+  sendTo.append('📧 Send to: ');
+  const strong = document.createElement('strong');
+  strong.textContent = contact.email;
+  sendTo.append(strong);
+  draftEl.append(note, pre, copyBtn, sendTo);
 }
 
 function copyEmailDraft(btn, text) {
@@ -911,7 +921,7 @@ function dismissIntro() {
 }
 
 // Prevent scroll during intro
-document.body.style.overflow = 'hidden';
+
 
 // ══════════════════════════════════════════════
 // CONTACT & FEEDBACK (ScholarPathIndia@proton.me)
