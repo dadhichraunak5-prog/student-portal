@@ -900,6 +900,7 @@ let introAutoTimer = null;
       introAutoTimer = setTimeout(dismissIntro, 6000);
     }
   }
+  document.body.style.overflow = 'hidden';
 
   // Start typing after short delay
   introTypeTimer = setTimeout(typeChar, 700);
