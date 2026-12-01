@@ -900,7 +900,6 @@ let introAutoTimer = null;
       introAutoTimer = setTimeout(dismissIntro, 6000);
     }
   }
-  document.body.style.overflow = 'hidden';
 
   // Start typing after short delay
   introTypeTimer = setTimeout(typeChar, 700);
@@ -922,7 +921,8 @@ function dismissIntro() {
 }
 
 // Prevent scroll during intro
-
+// Prevent scroll during intro
+document.body.style.overflow = 'hidden';
 
 // ══════════════════════════════════════════════
 // CONTACT & FEEDBACK (ScholarPathIndia@proton.me)
