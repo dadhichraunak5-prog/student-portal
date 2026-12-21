@@ -2,96 +2,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <title>ScholarPath India – Scholarships, Education Loans & Eligibility Checker</title>
-<meta name="description" content="Check eligibility for 45+ central, Rajasthan and private scholarships and compare education loans in India. Free, no login. Official links, document checklist and EMI calculator." />
-<meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://scholarpath-india-blond.vercel.app/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="ScholarPath India" />
-<meta property="og:title" content="ScholarPath India – Scholarships & Education Loans for Students" />
-<meta property="og:description" content="Free eligibility checker, scholarship directory, loan comparison and EMI calculator for Indian students." />
-<meta property="og:url" content="https://scholarpath-india-blond.vercel.app/" />
-<meta name="twitter:card" content="summary" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"ScholarPath India","url":"https://scholarpath-india-blond.vercel.app/","description":"Scholarships, education loans and eligibility checker for Indian students."}
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="description" content="Student Portal India – Find scholarships, education loans, eligibility checker and support in one place." />
+  <title>ScholarPath India – Scholarships & Loans for Students</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-
 <!-- ───────────────── NAV ───────────────── -->
 <header class="navbar" id="top">
   <div class="nav-inner">
-    <a href="#top" class="logo">
+    <a href="#/top" class="logo">
       <span class="logo-icon">🎓</span>
       <span class="logo-text">ScholarPath<span class="logo-accent">India</span></span>
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="#scholarships">🏆 Scholarships</a>
-      <a href="#loans">🏦 Loans</a>
-      <a href="#content">📚 Resources</a>
-      <a href="#support">🤝 Support</a>
-      <a href="#contact">📬 Contact Us</a>
-      <a href="#checker" class="btn-nav">Check Eligibility ✨</a>
+      <a href="#/top">Home</a>
+      <a href="#/scholarships">Scholarships</a>
+      <a href="#/loans">Loans</a>
+      <a href="#/content">Resources</a>
+      <a href="#/support">Support</a>
+      <a href="#/contact">Contact Us</a>
+      <a href="#/checker" class="btn-nav">Check eligibility</a>
     </nav>
-    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    <button class="hamburger" id="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Menu">☰</button>
   </div>
 </header>
 
 <!-- ───────────────── HERO ───────────────── -->
 <section class="hero">
-  <div class="hero-bg-shapes">
-    <div class="shape s1"></div>
-    <div class="shape s2"></div>
-    <div class="shape s3"></div>
-  </div>
   <div class="hero-inner">
-    <div class="hero-badge">🇮🇳 India's Student Aid Portal</div>
-    <h1>Find Your <span class="grad-text">Scholarship</span><br/>or <span class="grad-text">Education Loan</span></h1>
-    <p class="hero-sub">All Central & State scholarships · Education loans · Eligibility checker · Official helplines · Resources — in one Gen-Z friendly place.</p>
+    <div class="hero-badge">STUDENT AID · INDIA</div>
+    <h1>Find funding for<br><span class="grad-text">your education.</span></h1>
+    <p class="hero-sub">Explore scholarships and compare education loans across India. Check which schemes may fit your profile for free.</p>
     <div class="hero-btns">
-      <a href="#checker" class="btn-primary">🔍 Check My Eligibility</a>
-      <a href="#scholarships" class="btn-secondary">Browse All Schemes →</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><span>60+</span><small>Scholarships</small></div>
-      <div class="stat-div"></div>
-      <div class="stat"><span>11+</span><small>Loan Products</small></div>
-      <div class="stat-div"></div>
-      <div class="stat"><span>99%</span><small>EASY TO USE</small></div>
-      <div class="stat-div"></div>
-      <div class="stat"><span>Free</span><small>No Login Needed</small></div>
+      <a href="#/checker" class="btn-primary">Check eligibility →</a>
+      <a href="#/scholarships" class="btn-secondary">Browse scholarships</a>
     </div>
   </div>
+  <img class="campus" src="campus.svg" alt="">
 </section>
 
 <!-- ───────────────── 4 ICON CARDS ───────────────── -->
 <section class="four-cards">
   <div class="container">
     <div class="cards-grid">
-      <a href="#scholarships" class="card-icon scholarships-card">
+      <a href="#/scholarships" class="card-icon scholarships-card">
         <div class="card-emoji">🏆</div>
         <h3>Scholarships</h3>
         <p>Central, State, Private & CSR schemes. India-wide coverage.</p>
         <span class="card-cta">Explore →</span>
       </a>
-      <a href="#loans" class="card-icon loans-card">
+      <a href="#/loans" class="card-icon loans-card">
         <div class="card-emoji">🏦</div>
         <h3>Education Loans</h3>
         <p>Compare banks, rates, margin, subsidy & guarantees.</p>
         <span class="card-cta">Compare →</span>
       </a>
-      <a href="#content" class="card-icon content-card">
+      <a href="#/content" class="card-icon content-card">
         <div class="card-emoji">📚</div>
         <h3>Resources</h3>
         <p>Document checklists, guides, glossary & calculators.</p>
         <span class="card-cta">Learn →</span>
       </a>
-      <a href="#support" class="card-icon support-card">
+      <a href="#/support" class="card-icon support-card">
         <div class="card-emoji">🤝</div>
         <h3>Help & Support</h3>
         <p>Official helplines, emails, fraud prevention tips.</p>
@@ -485,31 +463,6 @@
         </ul>
       </div>
 
-      <!-- Support the Developer -->
-<!-- Donation feature disabled
-      <div class="resource-card donate-card" id="donate">
-        <div class="resource-icon">💖</div>
-        <h3>Support This Portal</h3>
-        <p>This portal is built with love to help students like you navigate India's scholarship and loan system for <strong>free</strong>. If it helped you, consider buying the developer a coffee! ☕</p>
-        <div class="qr-container">
-          <div class="qr-placeholder" id="qrPlaceholder">
-            <div class="qr-box">
-              <span>📱</span>
-              <p>QR Code</p>
-              <small>Upload your UPI QR code as <code>assets/qr.png</code></small>
-            </div>
-          </div>
-          <img src="assets/qr.png" alt="Donate QR Code" class="qr-img hidden" id="qrImage" onerror="this.classList.add('hidden'); document.getElementById('qrPlaceholder').classList.remove('hidden')" />
-        </div>
-        <p class="donate-note">Scan the QR code with any UPI app (PhonePe, GPay, Paytm etc.) to donate any amount you wish. Every ₹ helps keep this portal running and updated! 🙏</p>
-        <div class="donate-badges">
-          <span>📱 PhonePe</span>
-          <span>💚 GPay</span>
-          <span>🔵 Paytm</span>
-          <span>🟣 BHIM</span>
-        </div>
-      </div>
--->
     </div>
   </div>
 </section>
@@ -724,7 +677,7 @@
 
       <div class="legal-clause">
         <h4>5. Zero Fee Policy &amp; Anti-Fraud Safeguard</h4>
-        <p>ScholarPath India is 100% free. We <strong>never charge fees</strong> for scheme discovery, matching, or recommendations. We will NEVER solicit OTPs, passwords, Aadhaar OTPs, net banking credentials, or UPI payments. <!-- Any voluntary contribution made via UPI QR code is completely optional, non-refundable, and represents a charitable voluntary gift solely to help defray website hosting expenses, conferring no special service or relationship. --></p>
+        <p>ScholarPath India is 100% free. We <strong>never charge fees</strong> for scheme discovery, matching, or recommendations. We will NEVER solicit OTPs, passwords, Aadhaar OTPs, net banking credentials, or UPI payments.</p>
       </div>
 
       <div class="legal-clause">
@@ -771,16 +724,13 @@
       </div>
       <div class="footer-links">
         <h4>Quick Links</h4>
-        <a href="#scholarships">Scholarships</a>
-        <a href="#loans">Education Loans</a>
-        <a href="#content">Resources</a>
-        <a href="#support">Support &amp; Helplines</a>
-        <a href="#contact">Contact &amp; Feedback 📬</a>
-        <a href="#checker">Eligibility Checker</a>
+        <a href="#/scholarships">Scholarships</a>
+        <a href="#/loans">Education Loans</a>
+        <a href="#/content">Resources</a>
+        <a href="#/support">Support &amp; Helplines</a>
+        <a href="#/contact">Contact &amp; Feedback 📬</a>
+        <a href="#/checker">Eligibility Checker</a>
         <a href="javascript:void(0)" onclick="openTermsModal()">Terms &amp; Disclaimer ⚖️</a>
-<!-- Donation feature disabled
-        <a href="#donate-footer">Support the Portal 💖</a>
--->
       </div>
       <div class="footer-links">
         <h4>Official Portals</h4>
@@ -801,61 +751,14 @@
         <small>Data snapshot: Nov 2026. Rates & deadlines may change.</small>
       </div>
     </div>
-    <!-- ── SUPPORT / DONATE STRIP ── -->
-<!-- Donation feature disabled
-    <div class="donate-strip" id="donate-footer">
-      <div class="donate-strip-inner">
-        <div class="donate-text-block">
-          <div class="donate-heading">💖 Support This Portal</div>
-          <p class="donate-body">
-            This portal is built with love to help students like you navigate India's scholarship
-            and loan system for <strong>free</strong>. If it helped you, consider buying the
-            developer a coffee! ☕
-          </p>
-          <p class="donate-sub">
-            Scan the QR code with any UPI app to donate any amount you wish.
-            Every ₹ helps keep this portal running and updated! 🙏
-          </p>
-          <div class="donate-upi-badges">
-            <span>📱 PhonePe</span>
-            <span>💚 GPay</span>
-            <span>🔵 Paytm</span>
-            <span>🟣 BHIM</span>
-            <span>🏦 Any UPI App</span>
-          </div>
-        </div>
-        <div class="donate-qr-block">
-          <div class="donate-qr-label">Scan &amp; Pay ↓</div>
-          <div class="donate-qr-wrap">
-            <img
-              src="assets/qr.png"
-              alt="UPI QR Code — Donate to ScholarPath India"
-              class="donate-qr-img"
-              id="footerQR"
-              onerror="this.closest('.donate-qr-wrap').innerHTML=fallbackQR()"
-            />
-          </div>
-          <div class="donate-qr-note">Any amount · Payments is Completely optional · No login</div>
-        </div>
-      </div>
-    </div>
--->
-
     <div class="footer-bottom">
       <p>Built with ❤️ for every student in India. Data ON Nov 2026 · <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Report Cyber Fraud: 1930</a> · <a href="javascript:void(0)" onclick="openTermsModal()" style="color:var(--text2); text-decoration:underline;">Terms &amp; Conditions</a></p>
     </div>
   </div>
 </footer>
-<!-- Donation feature disabled
-<script>
-function fallbackQR(){
-  return `<div class="donate-qr-placeholder"><span>📱</span><p>QR Code</p><small>Add <code>assets/qr.png</code></small></div>`;
-}
-</script>
--->
 
 <!-- Back to Top -->
-<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'instant'})">↑</button>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
