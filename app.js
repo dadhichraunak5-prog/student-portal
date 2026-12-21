@@ -15,7 +15,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initScholarshipModal();
   initEligibilityForm();
   initTabSwitcher();
-  initQRImage();
 });
 
 // ══════════════════════════════════════════════
@@ -25,13 +24,42 @@ function initNavbar() {
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.getElementById('navLinks');
   if (!hamburger || !navLinks) return;
-  hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
+  const views = [...document.querySelectorAll('body > section')];
+  const menu = open => {
+    navLinks.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+  };
+  hamburger.onclick = () => menu(!navLinks.classList.contains('open'));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+      menu(false);
+      hamburger.focus();
+    }
   });
-  // Close on nav link click
-  navLinks.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  function renderView() {
+    const requested = location.hash.replace(/^#\/?/, '');
+    const route = views.some(v => v.id && v.id === requested) ? requested : 'top';
+    views.forEach(v => v.hidden = (v.id || 'top') !== route);
+    for (const link of navLinks.children) {
+      if (link.hash === '#/' + route) {
+        link.setAttribute('aria-current', 'page');
+        document.title = link.textContent + ' | ScholarPath India';
+      } else link.removeAttribute('aria-current');
+    }
+    menu(false);
+    const heading = document.querySelector('section:not([hidden]) :is(h1,h2)');
+    heading.tabIndex = -1;
+    heading.focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+  history.scrollRestoration = 'manual';
+  window.addEventListener('hashchange', renderView);
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#/"]');
+    if (link && link.hash === location.hash) renderView();
+    if (!e.target.closest('.navbar')) menu(false);
   });
+  renderView();
 }
 
 // ══════════════════════════════════════════════
@@ -451,7 +479,7 @@ function runEligibilityCheck() {
         <div style="font-size:1rem;font-weight:700;color:var(--white);margin-bottom:8px">🏦 Education Loan Eligibility</div>
         <div style="font-size:0.875rem;color:var(--text2)">
           ${loanEligible
-            ? '✅ You may be eligible for SBI Education Loans and PM-Vidyalaxmi scheme. See the <a href="#loans" style="color:var(--accent)">Loans section</a> for full details, interest rates, and collateral requirements.'
+            ? '✅ You may be eligible for SBI Education Loans and PM-Vidyalaxmi scheme. See the <a href="#/loans" style="color:var(--accent)">Loans section</a> for full details, interest rates, and collateral requirements.'
             : '⚠️ Your income level may affect subsidy eligibility, but you can still apply for a standard education loan. Visit an SBI branch or <a href="https://sbi.bank.in/web/personal-banking/loans/education-loans" target="_blank" style="color:var(--accent)">SBI Education Loans</a> for assessment.'}
         </div>
       </div>
@@ -461,7 +489,7 @@ function runEligibilityCheck() {
     `;
 
     resultsEl.innerHTML = html;
-    resultsEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    resultsEl.scrollIntoView({ behavior: 'instant', block: 'nearest' });
   }, 500);
 }
 
@@ -773,24 +801,14 @@ ${name.split(',')[0] || '[Your Name]'}
 Contact found on: ScholarPath India Portal | Official contact source: ${contact.name}`;
 
   draftEl.classList.remove('hidden');
-  draftEl.innerHTML = '';
-  const note = document.createElement('div');
-  note.style.cssText = 'margin-bottom:10px;font-size:0.8rem;color:var(--warning)';
-  note.textContent = '⚠️ Review this draft carefully before sending. This is a template — fill in your specific details.';
-  const pre = document.createElement('pre');
-  pre.style.cssText = 'white-space:pre-wrap;font-family:monospace;font-size:0.82rem;line-height:1.7';
-  pre.textContent = draft;
-  const copyBtn = document.createElement('button');
-  copyBtn.className = 'copy-btn';
-  copyBtn.textContent = '📋 Copy to Clipboard';
-  copyBtn.addEventListener('click', () => copyEmailDraft(copyBtn, draft));
-  const sendTo = document.createElement('div');
-  sendTo.style.cssText = 'margin-top:12px;font-size:0.8rem;color:var(--text3)';
-  sendTo.append('📧 Send to: ');
-  const strong = document.createElement('strong');
-  strong.textContent = contact.email;
-  sendTo.append(strong);
-  draftEl.append(note, pre, copyBtn, sendTo);
+  draftEl.innerHTML = `
+    <div style="margin-bottom:10px;font-size:0.8rem;color:var(--warning)">⚠️ Review this draft carefully before sending. This is a template — fill in your specific details.</div>
+    <pre style="white-space:pre-wrap;font-family:monospace;font-size:0.82rem;line-height:1.7">${draft}</pre>
+    <button class="copy-btn" onclick="copyEmailDraft(this, \`${draft.replace(/`/g, '\\`')}\`)">📋 Copy to Clipboard</button>
+    <div style="margin-top:12px;font-size:0.8rem;color:var(--text3)">
+      📧 Send to: <strong>${contact.email}</strong>
+    </div>
+  `;
 }
 
 function copyEmailDraft(btn, text) {
@@ -820,108 +838,6 @@ function initTabSwitcher() {
     });
   });
 }
-
-// ══════════════════════════════════════════════
-// QR IMAGE (Try to load owner's QR)
-// ══════════════════════════════════════════════
-function initQRImage() {
-  const qrImg = document.getElementById('qrImage');
-  const qrPlaceholder = document.getElementById('qrPlaceholder');
-  if (!qrImg || !qrPlaceholder) return;
-  qrImg.onload = () => {
-    qrImg.classList.remove('hidden');
-    qrPlaceholder.classList.add('hidden');
-  };
-  qrImg.onerror = () => {
-    qrImg.classList.add('hidden');
-    qrPlaceholder.classList.remove('hidden');
-  };
-  // Trigger load check
-  if (qrImg.complete && qrImg.naturalWidth > 0) {
-    qrImg.onload();
-  }
-}
-
-
-// ══════════════════════════════════════════════
-// 3D INTRO SCREEN
-// ══════════════════════════════════════════════
-let introTypeTimer = null;
-let introAutoTimer = null;
-
-(function initIntro() {
-  const overlay = document.getElementById('introOverlay');
-  if (!overlay) return;
-
-  // Create floating particles (responsive count: 30 on mobile, 55 on desktop for best performance)
-  const particleContainer = document.getElementById('introParticles');
-  if (particleContainer) {
-    const particleCount = window.innerWidth < 600 ? 30 : 55;
-    for (let i = 0; i < particleCount; i++) {
-      const p = document.createElement('div');
-      p.className = 'intro-particle';
-      p.style.cssText = [
-        'left:' + Math.random() * 100 + '%',
-        'width:' + (Math.random() * 3 + 1) + 'px',
-        'height:' + (Math.random() * 3 + 1) + 'px',
-        'animation-duration:' + (Math.random() * 8 + 8) + 's',
-        'animation-delay:' + (Math.random() * 8) + 's',
-        '--drift:' + ((Math.random() - 0.5) * 120) + 'px',
-        'opacity:' + (Math.random() * 0.5 + 0.3),
-        'background:' + (Math.random() > 0.5 ? 'rgba(0,212,170,0.8)' : Math.random() > 0.5 ? 'rgba(124,58,237,0.8)' : 'rgba(251,191,36,0.8)')
-      ].join(';');
-      particleContainer.appendChild(p);
-    }
-  }
-
-  // Typewriter effect
-  const fullText = "Scroll and explore all the avenues of financial assistance to make your academic journey smooth and perfect.";
-  const typeEl = document.getElementById('introTypewriter');
-  const cursorEl = document.getElementById('introCursor');
-  const enterBtn = document.getElementById('introEnterBtn');
-  let charIndex = 0;
-
-  function typeChar() {
-    if (!typeEl || !overlay || overlay.classList.contains('exit')) return;
-    if (charIndex < fullText.length) {
-      typeEl.textContent += fullText[charIndex];
-      charIndex++;
-      const ch = fullText[charIndex - 1];
-      const delay = ch === '.' ? 400 : ch === ',' ? 200 : ch === ' ' ? 60 : Math.random() * 35 + 25;
-      introTypeTimer = setTimeout(typeChar, delay);
-    } else {
-      // Typing done — show button
-      if (cursorEl) cursorEl.style.animation = 'none';
-      if (enterBtn) {
-        enterBtn.classList.remove('hidden');
-        enterBtn.style.animation = 'btnPulse 2s ease-in-out infinite';
-      }
-      // Auto-dismiss after 6 seconds of inactivity
-      introAutoTimer = setTimeout(dismissIntro, 6000);
-    }
-  }
-
-  // Start typing after short delay
-  introTypeTimer = setTimeout(typeChar, 700);
-
-  // Auto-dismiss after 14 seconds total
-  setTimeout(dismissIntro, 14000);
-})();
-
-function dismissIntro() {
-  if (introTypeTimer) clearTimeout(introTypeTimer);
-  if (introAutoTimer) clearTimeout(introAutoTimer);
-  const overlay = document.getElementById('introOverlay');
-  if (!overlay || overlay.classList.contains('exit')) return;
-  overlay.classList.add('exit');
-  setTimeout(function() {
-    overlay.classList.add('gone');
-    document.body.style.overflow = '';
-  }, 850);
-}
-
-// Prevent scroll during intro
-
 
 // ══════════════════════════════════════════════
 // CONTACT & FEEDBACK (ScholarPathIndia@proton.me)
@@ -959,7 +875,7 @@ function fallbackCopy(text, btn, originalHTML) {
 function focusFeedbackForm() {
   const block = document.getElementById('feedbackFormBlock');
   if (block) {
-    block.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    block.scrollIntoView({ behavior: 'instant', block: 'center' });
     const nameInput = document.getElementById('contactSenderName');
     if (nameInput) setTimeout(() => nameInput.focus(), 400);
   }
