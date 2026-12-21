@@ -1,7 +1,7 @@
 // ============================================================
 // data.js — All scholarship, loan, subsidy & helpline data
 // Source: Student Scholarship & Education Loan Directory India
-// Data snapshot: 25 November 2026
+// Data snapshot: 21 December 2026
 // ============================================================
 
 const SCHOLARSHIPS = [
@@ -12,7 +12,7 @@ const SCHOLARSHIPS = [
     provider: "Dept. of Higher Education, Ministry of Education",
     type: ["central", "merit"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "₹12,000/yr (UG 1-3 yr) · ₹20,000/yr (UG 4-5 yr / PG)",
     amountShort: "₹12,000 – ₹20,000/yr",
     income: "Up to ₹4.5 Lakh / year",
@@ -27,7 +27,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Student must be above 80th percentile in board. Cannot receive another scholarship simultaneously. Apply via NSP OTR.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["ug", "pg", "merit", "income-based"]
   },
   {
@@ -36,7 +36,7 @@ const SCHOLARSHIPS = [
     provider: "AICTE / Ministry of Education",
     type: ["central", "girl", "merit"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "₹50,000/yr (Lump Sum)",
     amountShort: "₹50,000/yr",
     income: "Up to ₹8 Lakh / year",
@@ -51,7 +51,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Max 2 girl children per family. For first-year (4 yr support) or lateral entry (3 yr support). Course & institute must meet AICTE rules.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["girl", "engineering", "diploma", "income-based"]
   },
   {
@@ -60,7 +60,7 @@ const SCHOLARSHIPS = [
     provider: "AICTE / Ministry of Education",
     type: ["central", "pwd"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "Up to ₹50,000/yr",
     amountShort: "Up to ₹50,000/yr",
     income: "Up to ₹8 Lakh / year",
@@ -75,7 +75,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "⚠️ Must give UDID data-sharing consent on UDID portal BEFORE applying on NSP.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["pwd", "engineering", "diploma"]
   },
   {
@@ -84,7 +84,7 @@ const SCHOLARSHIPS = [
     provider: "AICTE / Ministry of Education",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "Up to ₹50,000/yr",
     amountShort: "Up to ₹50,000/yr",
     income: "As per scheme (income not primary criterion)",
@@ -99,7 +99,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "For vulnerable groups: orphans, COVID-19 orphans, CAPF/Armed Forces martyrs' wards. Check exact group definitions in current guideline.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["orphan", "capf", "engineering", "diploma"]
   },
   {
@@ -108,7 +108,7 @@ const SCHOLARSHIPS = [
     provider: "UGC",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "₹80,000/yr (up to 5 years)",
     amountShort: "₹80,000/yr",
     income: "Below ₹4.5 Lakh / year",
@@ -123,7 +123,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.ugc.gov.in/Scholarships/stu_Scholarship5",
     portal: "NSP – scholarships.gov.in",
     notes: "10,000 slots annually. Must have passed Class 12 from NE school. Regular UG only.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["northeast", "ug", "income-based"]
   },
   {
@@ -132,7 +132,7 @@ const SCHOLARSHIPS = [
     provider: "UGC",
     type: ["central", "merit"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "₹1,50,000/yr (up to 2 years)",
     amountShort: "₹1,50,000/yr",
     income: "As per UGC scheme rules",
@@ -147,7 +147,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
     portal: "NSP – scholarships.gov.in",
     notes: "10,000 slots/year. Age limit 30 years. Integrated programme students: PG component only.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["pg", "merit", "ugc"]
   },
   {
@@ -155,8 +155,8 @@ const SCHOLARSHIPS = [
     name: "PM YASASVI Post-Matric Scholarship (OBC / EBC / DNT)",
     provider: "Dept. of Social Justice & Empowerment",
     type: ["central"],
-    status: "open",
-    deadline: "30-Nov-2026 (Top Class College); Top Class School CLOSED (15-Nov-2026)",
+    status: "verify",
+    deadline: "Post-Matric: check state portal; Top Class School: 31-Dec-2026; Top Class College: CLOSED (11-Dec-2026)",
     amount: "Varies by component (Post-Matric, Top Class School/College)",
     amountShort: "Varies by component",
     income: "As per scheme (varies by sub-scheme)",
@@ -170,7 +170,7 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://socialjustice.gov.in/index.php/schemes/101",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ Top Class School window (15-Nov-2026) has passed. Rajasthan, Kerala & Karnataka students: check NSP live announcement for any state-specific enablement. Top Class College & Post-Matric still open till 30-Nov-2026.",
+    notes: "Post-Matric dates vary by state. For Top Class School, students from Rajasthan, Kerala and Karnataka should check NSP for access before applying.",
     lastVerified: "25-Nov-2026",
     tags: ["obc", "ebc", "dnt", "post-matric"]
   },
@@ -179,8 +179,8 @@ const SCHOLARSHIPS = [
     name: "Central Sector Top Class Education Scholarship for SC Students",
     provider: "Dept. of Social Justice & Empowerment",
     type: ["central"],
-    status: "open",
-    deadline: "30-Nov-2026",
+    status: "closed",
+    deadline: "CLOSED (11-Dec-2026)",
     amount: "Tuition + living/academic allowance (as per guideline)",
     amountShort: "Tuition + allowances",
     income: "As per 2026-27 guideline",
@@ -195,8 +195,8 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Institution must be in empanelled list. Use 2026-27 scheme guideline for exact income cap and institute list.",
-    lastVerified: "25-Nov-2026",
-    tags: ["sc", "higher-education", "top-class"]
+    lastVerified: "21-Dec-2026",
+    tags: ["sc", "higher-education", "top-class", "closed"]
   },
   {
     id: 9,
@@ -204,7 +204,7 @@ const SCHOLARSHIPS = [
     provider: "Ministry of Tribal Affairs",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "As per current notification (scholarship + fellowship components)",
     amountShort: "Scholarship + Fellowship",
     income: "As per threshold in notification",
@@ -219,7 +219,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Separate scholarship and fellowship components. Check which component you need and eligible institution.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["st", "higher-education"]
   },
   {
@@ -228,7 +228,7 @@ const SCHOLARSHIPS = [
     provider: "Dept. of Empowerment of Persons with Disabilities",
     type: ["central", "pwd"],
     status: "open",
-    deadline: "30-Nov-2026 (Post-Matric & Top Class); Pre-Matric CLOSED (31-Oct-2026)",
+    deadline: "31-Dec-2026 (Post-Matric & Top Class); Pre-Matric CLOSED (31-Oct-2026)",
     amount: "As per disability/scheme guideline",
     amountShort: "As per scheme",
     income: "As per annual guideline",
@@ -242,8 +242,8 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ UDID data-sharing consent on UDID portal required BEFORE applying. Pre-Matric window is CLOSED (31-Oct-2026); only Post-Matric & Top Class remain open till 30-Nov-2026.",
-    lastVerified: "25-Nov-2026",
+    notes: "UDID data-sharing consent on the UDID portal is required before applying. The Pre-Matric window has closed.",
+    lastVerified: "21-Dec-2026",
     tags: ["pwd", "pre-matric", "post-matric"]
   },
   {
@@ -276,7 +276,7 @@ const SCHOLARSHIPS = [
     provider: "Ministry of Home Affairs / Welfare & Rehabilitation Board",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "As per scheme (professional/technical degree)",
     amountShort: "As per 2026-27 scheme",
     income: "Service/martyr/disabled/retired status required",
@@ -291,7 +291,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Very specific: defined martyr/disabled/retired categories. Not for all CAPF wards. Read current FAQ.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["capf", "defence", "professional"]
   },
   {
@@ -300,7 +300,7 @@ const SCHOLARSHIPS = [
     provider: "Ministry of Home Affairs",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "As per 2026-27 scheme",
     amountShort: "As per scheme",
     income: "Police martyr ward",
@@ -315,7 +315,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Police martyr must have died in a notified terror or Naxal attack. Check eligibility with state police authority.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["police", "martyr"]
   },
   {
@@ -324,7 +324,7 @@ const SCHOLARSHIPS = [
     provider: "Railway Board",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026",
     amount: "As per 2026-27 scheme",
     amountShort: "As per scheme",
     income: "Railway employee ward",
@@ -339,7 +339,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "Service-related categories of railway employees apply. Check current NSP scheme specification.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["railway", "ward"]
   },
   {
@@ -347,8 +347,8 @@ const SCHOLARSHIPS = [
     name: "Financial Assistance for Wards of Beedi/Cine/IOMC/LSDM Workers",
     provider: "Ministry of Labour & Employment",
     type: ["central"],
-    status: "closed",
-    deadline: "CLOSED (31-Oct-2026)",
+    status: "open",
+    deadline: "31-Dec-2026 (Post-Matric); Pre-Matric CLOSED (31-Oct-2026)",
     amount: "Class-wise benefits as per scheme",
     amountShort: "Class-wise",
     income: "Worker family",
@@ -362,17 +362,17 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ NSP student application closed 31-Oct-2026. Watch NSP for the next cycle or any reopening notice.",
-    lastVerified: "25-Nov-2026",
-    tags: ["labour", "pre-matric", "post-matric", "closed"]
+    notes: "Only Post-Matric applications remain open on NSP.",
+    lastVerified: "21-Dec-2026",
+    tags: ["labour", "pre-matric", "post-matric"]
   },
   {
     id: 16,
     name: "National Means-cum-Merit Scholarship (NMMS)",
     provider: "Dept. of School Education & Literacy",
     type: ["central", "merit"],
-    status: "closed",
-    deadline: "CLOSED for students (15-Nov-2026). Institute (L1) verification till 30-Nov-2026; District (L2) verification till 15-Dec-2026",
+    status: "open",
+    deadline: "31-Dec-2026",
     amount: "As per scheme (school continuation support)",
     amountShort: "School-level support",
     income: "Economically Weaker Sections",
@@ -386,9 +386,9 @@ const SCHOLARSHIPS = [
     helpEmail: "helpdesk@nsp.gov.in",
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
-    notes: "⚠️ Student application window closed 15-Nov-2026. Already-applied students: ensure school (L1, by 30-Nov-2026) and district (L2, by 15-Dec-2026) verification is completed. NOT a college-level scholarship. State-level test required.",
-    lastVerified: "25-Nov-2026",
-    tags: ["school", "class8", "ews", "merit", "closed"]
+    notes: "NSP lists student applications through 31-Dec-2026 but shows institute verification closed on 30-Nov-2026. Confirm verification with your school. State-level test required.",
+    lastVerified: "21-Dec-2026",
+    tags: ["school", "class8", "ews", "merit"]
   },
   {
     id: 17,
@@ -396,7 +396,7 @@ const SCHOLARSHIPS = [
     provider: "Ministry of Education / AICTE",
     type: ["central"],
     status: "open",
-    deadline: "30-Nov-2026",
+    deadline: "31-Dec-2026 (renewals; check fresh admissions separately)",
     amount: "Fee + maintenance (varies by course/institution)",
     amountShort: "Fee + Maintenance",
     income: "J&K/Ladakh domicile",
@@ -411,7 +411,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://scholarships.gov.in/",
     portal: "NSP – scholarships.gov.in",
     notes: "For students domiciled in J&K or Ladakh. Seats and fee/maintenance amounts vary. Check if fresh or renewal for your year.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["jk", "ladakh", "professional"]
   },
 
@@ -421,7 +421,7 @@ const SCHOLARSHIPS = [
     name: "CM Higher Education Scholarship (Mukhyamantri Uchh Shiksha Chhatravritti)",
     provider: "Rajasthan College Education Department",
     type: ["rajasthan", "merit"],
-    status: "open",
+    status: "verify",
     deadline: "Check Rajasthan SSO portal",
     amount: "₹5,000/yr (₹500/month × 10 months) · ₹10,000/yr for PwD (40%+)",
     amountShort: "₹5,000/yr (₹10,000 for PwD)",
@@ -445,7 +445,7 @@ const SCHOLARSHIPS = [
     name: "Devnarayan Girls Student Incentive Scheme (UG/PG)",
     provider: "Rajasthan SJE / College Education Dept.",
     type: ["rajasthan", "girl"],
-    status: "open",
+    status: "verify",
     deadline: "Check Rajasthan SSO portal",
     amount: "₹10,000/yr (UG) · ₹20,000/yr (PG)",
     amountShort: "₹10,000–₹20,000/yr",
@@ -517,7 +517,7 @@ const SCHOLARSHIPS = [
     name: "Anuprati Scholarship Scheme (Competitive Exam Achievers)",
     provider: "Rajasthan SJE / Minority Dept.",
     type: ["rajasthan"],
-    status: "open",
+    status: "verify",
     deadline: "Check sjms.rajasthan.gov.in",
     amount: "Incentive for admission to IIT/IIM/AIIMS/NIT/CLAT/state govt colleges + competitive exams (varies)",
     amountShort: "Incentive as per achievement",
@@ -541,7 +541,7 @@ const SCHOLARSHIPS = [
     name: "Rajasthan Post-Matric Scholarships (SC/ST/OBC/SBC/EBC/DNT/Minority)",
     provider: "Rajasthan SJE / TAD / Minority Dept.",
     type: ["rajasthan"],
-    status: "open",
+    status: "verify",
     deadline: "Check Rajasthan scholarship portal",
     amount: "Tuition + non-refundable fees + hosteller/day scholar maintenance (varies by category & course group)",
     amountShort: "Tuition + Maintenance (varies)",
@@ -591,8 +591,8 @@ const SCHOLARSHIPS = [
     name: "HDFC Bank Parivartan ECSS Programme 2026-27",
     provider: "HDFC Bank CSR / Parivartan",
     type: ["private"],
-    status: "open",
-    deadline: "15-Dec-2026",
+    status: "closed",
+    deadline: "CLOSED (15-Dec-2026)",
     amount: "₹15,000 (Class 1–6) · ₹18,000 (Class 7–12/Diploma/ITI) · ₹30,000 (General UG) · ₹50,000 (Professional UG) · ₹35,000 (General PG) · ₹75,000 (Professional PG)",
     amountShort: "₹15K–₹75K depending on level",
     income: "Up to ₹2.5 Lakh / year",
@@ -607,8 +607,8 @@ const SCHOLARSHIPS = [
     officialURL: "https://www.parivartanecss.com/",
     portal: "parivartanecss.com (redirects to Buddy4Study form)",
     notes: "Crisis preference: personal/family crisis in past 3 years threatening study. Apply via official Parivartan ECSS site.",
-    lastVerified: "25-Nov-2026",
-    tags: ["private", "hdfc", "income-based", "all-levels"]
+    lastVerified: "21-Dec-2026",
+    tags: ["private", "hdfc", "income-based", "all-levels", "closed"]
   },
   {
     id: 26,
@@ -663,8 +663,8 @@ const SCHOLARSHIPS = [
     name: "SDEF India Scholarship Programme 2026-27",
     provider: "Swami Dayanand Education Foundation",
     type: ["private", "merit"],
-    status: "open",
-    deadline: "30-Nov-2026",
+    status: "verify",
+    deadline: "Previous deadline: 30-Nov-2026. Check provider for any extension.",
     amount: "Up to ₹50,000/yr · Up to ₹2 Lakh total (4 years)",
     amountShort: "Up to ₹50,000/yr",
     income: "Up to ₹12 Lakh / year",
@@ -751,7 +751,7 @@ const SCHOLARSHIPS = [
     officialURL: "https://app.sitaramjindalfoundation.org/Student/FAQ",
     portal: "app.sitaramjindalfoundation.org",
     notes: "No fixed deadline — rolling applications. Final-year students NOT eligible. Income certificate must not be older than 4 years. Half-yearly disbursement.",
-    lastVerified: "25-Nov-2026",
+    lastVerified: "21-Dec-2026",
     tags: ["private", "income-based", "all-levels", "rolling"]
   },
 
@@ -761,8 +761,8 @@ const SCHOLARSHIPS = [
     name: "Post-Matric Scholarship for Minorities (Class 11 to PhD)",
     provider: "Ministry of Minority Affairs, Govt. of India",
     type: ["central", "minority"],
-    status: "open",
-    deadline: "30-Nov-2026 (Verify on NSP)",
+    status: "verify",
+    deadline: "Check NSP for 2026-27 availability and deadline",
     amount: "~₹7,000/yr (Day Scholar) · ~₹10,000/yr (Hosteller) + fee components",
     amountShort: "₹7,000–₹10,000/yr + fees",
     income: "Up to ₹2 Lakh / year",
@@ -785,8 +785,8 @@ const SCHOLARSHIPS = [
     name: "Merit-cum-Means (MCM) Scholarship for Minorities – Professional & Technical Courses",
     provider: "Ministry of Minority Affairs, Govt. of India",
     type: ["central", "minority", "merit"],
-    status: "open",
-    deadline: "30-Nov-2026 (Verify on NSP)",
+    status: "verify",
+    deadline: "Check NSP for 2026-27 availability and deadline",
     amount: "Course fee up to ₹20,000/yr + ~₹10,000 (Hosteller) / ~₹5,000 (Day Scholar) maintenance",
     amountShort: "Up to ₹20,000 fees + maintenance",
     income: "Up to ₹2.5 Lakh / year",
@@ -809,7 +809,7 @@ const SCHOLARSHIPS = [
     name: "Begum Hazrat Mahal National Scholarship (Minority Girls, Class 9–12)",
     provider: "Maulana Azad Education Foundation",
     type: ["central", "minority", "girl"],
-    status: "open",
+    status: "verify",
     deadline: "Verify at maef.nic.in",
     amount: "₹5,000/yr (Class 9–10) · ₹6,000/yr (Class 11–12)",
     amountShort: "₹5,000–₹6,000/yr",
